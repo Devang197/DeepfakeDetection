@@ -191,14 +191,6 @@ Potential improvements include:
 
 The project can be extended into a comprehensive deepfake detection platform capable of analyzing videos in real time and providing interpretable predictions to help users identify AI-manipulated media.
 
-## 👨‍💻 Author
-
-**Your Name**
-
-Computer Science and Engineering | Artificial Intelligence & Machine Learning
-
-GitHub: [Your GitHub Profile](YOUR_GITHUB_URL)
-
 ---
 
 ⭐ If you find this project interesting, consider giving the repository a star!
